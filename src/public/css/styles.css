@@ -1,0 +1,26 @@
+.camera-container {
+    position: relative;
+    width: 100%;
+    max-width: 720px; 
+    margin: auto;
+}
+
+#camera-feed, #overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Optional: for rounded corners */
+}
+
+/* The video element is underneath, so we just see it */
+#camera-feed {
+    position: relative; /* Take up space in the layout */
+    z-index: 1;
+}
+
+/* The canvas is transparent and sits on top */
+#overlay {
+    z-index: 2;
+}
